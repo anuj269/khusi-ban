@@ -1,0 +1,122 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+ 
+    background-image: url("khushi-ban.jpg");
+    background-size: auto;      /* This stops the zooming */
+    background-repeat: repeat;  /* Repeats the image naturally */
+    background-attachment: fixed; 
+    font-family: 'Georgia', serif;
+    color: #000000;
+    
+}
+
+.overlay {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(194, 188, 188, 0.9); /* High readability */
+    z-index: -1;
+}
+
+/* Container */
+.content {
+    max-width: 850px; /* Limits width on desktop for readability */
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* HERO - Centered */
+.hero {
+    text-align: center;
+    padding: 80px 20px 40px;
+}
+
+.hero h1 { font-size: 4rem; }
+.subtitle { color: #740e0e; font-weight: bold; }
+
+/* TEXT BLOCKS - Full width */
+.text-block {
+    width: 100%;
+    margin-bottom: 40px;
+    text-align: left; /* Normal paragraph flow */
+}
+
+.text-block p {
+    margin-bottom: 15px;
+}
+
+/* IMAGE ALIGNMENT - Middle */
+.img-container {
+    width: 100%;
+    text-align: center; /* This centers the image */
+    margin: 40px 0;
+}
+
+.img-container img {
+    max-width: 100%; /* Responsive for mobile */
+    width: 300px;    /* Standard size on desktop */
+    height: auto;
+    border-radius: 4px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.caption {
+    font-size: 0.9rem;
+    font-style: italic;
+    margin-top: 10px;
+    color: #444;
+}
+
+/* Author Section */
+.author {
+    text-align: center;
+    border-top: 1px solid #ccc;
+    padding-top: 40px;
+    margin-top: 60px;
+}
+
+.author img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.socials a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 40px;
+    color: #666;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 600px) {
+    .hero h1 { font-size: 2.5rem; }
+    .img-container img { width: 90%; } /* Larger images on small screens */
+    .content { padding: 15px; }
+}
+/* This targets the 'box' you created in the HTML */
+.img-container {
+    display: block;    /* Ensures it takes up the full row */
+    text-align: center; /* Centers the image inside the box */
+    width: 100%;       /* Spans the full width of the text area */
+    margin: 30px 0;    /* Adds space above and below the image */
+}
+
+/* This makes sure the image doesn't break on mobile */
+.img-container img {
+    max-width: 100%;   /* Won't overflow on small screens */
+    height: auto;      /* Keeps the image proportions correct */
+}
